@@ -1,0 +1,338 @@
+/* ============================================================
+   CV Website — UTS Pemrograman Web I IF204 UNSIA
+   ============================================================ */
+
+/* Reset dasar */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f9fc;
+  color: #1a1a2e;
+  line-height: 1.7;
+}
+
+
+/* ============================================================
+   DIKERJAKAN OLEH: HADI
+   Navbar + Hero
+   ============================================================ */
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2.5rem;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.nav-logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #1e3a5f;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #6b7280;
+}
+
+.nav-links a:hover {
+  color: #1e3a5f;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  padding: 5rem 4rem;
+  background-color: #1e3a5f;
+  color: #ffffff;
+  min-height: 80vh;
+}
+
+.hero-photo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid rgba(255, 255, 255, 0.3);
+  flex-shrink: 0;
+}
+
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.nama-aksen {
+  color: #f59e0b;
+}
+
+.hero-text h2 {
+  font-size: 1.1rem;
+  font-weight: normal;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 1.5rem;
+  max-width: 500px;
+}
+
+.hero-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-solid {
+  padding: 0.6rem 1.4rem;
+  background-color: #f59e0b;
+  color: #1a1a2e;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.btn-solid:hover {
+  background-color: #d97706;
+}
+
+.btn-outline {
+  padding: 0.6rem 1.4rem;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  color: #ffffff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.btn-outline:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+
+/* ============================================================
+   DIKERJAKAN OLEH: LEA
+   Styling untuk section About Me
+   ============================================================ */
+
+/* ISI DI SINI */
+
+
+/* ============================================================
+   DIKERJAKAN OLEH: HARYO
+   Styling untuk tabel Skills
+   ============================================================ */
+
+/* ISI DI SINI */
+
+
+/* ============================================================
+   DIKERJAKAN OLEH: ANDREAS
+   Styling untuk section Experience
+   ============================================================ */
+
+/* ISI DI SINI */
+
+
+/* ============================================================
+   DIKERJAKAN OLEH: SEPTIAMBODO HARYO
+   Styling untuk Education, Lists, Contact, Footer
+   ============================================================ */
+/* ======================================================
+   CSS — Bagian: Education + Lists, Contact, Footer
+   DIKERJAKAN OLEH: SEPTIAMBODO HARYO
+====================================================== */
+
+/* ---------- Section umum ---------- */
+#education,
+#contact {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+#education h2,
+#contact h2 {
+  font-size: 1.8rem;
+  color: #1e293b;
+  border-bottom: 3px solid #3b82f6;
+  display: inline-block;
+  padding-bottom: 0.3rem;
+  margin-bottom: 1.5rem;
+}
+
+#education h3 {
+  font-size: 1.15rem;
+  color: #334155;
+  margin: 1.5rem 0 0.75rem;
+}
+
+/* ---------- Ordered list (riwayat pendidikan) ---------- */
+#education ol {
+  list-style: none;
+  counter-reset: edu;
+  padding-left: 0;
+}
+
+#education ol li {
+  position: relative;
+  counter-increment: edu;
+  padding: 0.75rem 1rem 0.75rem 3rem;
+  margin-bottom: 0.75rem;
+  background: #f8fafc;
+  border-left: 4px solid #3b82f6;
+  border-radius: 6px;
+}
+
+#education ol li::before {
+  content: counter(edu);
+  position: absolute;
+  left: 0.9rem;
+  top: 0.75rem;
+  width: 1.5rem;
+  height: 1.5rem;
+  background: #3b82f6;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+#education ol li small {
+  color: #64748b;
+}
+
+/* ---------- Unordered list (mata kuliah) — gaya pill/tag ---------- */
+#education ul {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+#education ul li {
+  background: #e0e7ff;
+  color: #3730a3;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+
+/* ---------- Contact ---------- */
+.contact-intro {
+  color: #475569;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.contact-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.contact-list li { margin: 0; }
+
+.contact-list a {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1rem 1.1rem;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  text-decoration: none;
+  color: inherit;
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+
+.contact-list a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(59, 130, 246, .15);
+  border-color: #3b82f6;
+}
+
+.contact-list svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: #3b82f6;
+  background: #eff6ff;
+  padding: 0.55rem;
+  box-sizing: content-box;
+  border-radius: 10px;
+}
+
+.contact-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.contact-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+.contact-value {
+  font-size: 0.92rem;
+  color: #1e293b;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  margin-top: 3rem;
+  padding: 1.5rem;
+  text-align: center;
+  background: #1e293b;
+  color: #cbd5e1;
+  font-size: 0.9rem;
+}
+
+footer p {
+  margin: 0.25rem 0;
+}
