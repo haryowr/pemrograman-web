@@ -25,7 +25,7 @@
     <header class="hero" id="home">
       <div class="hero-photo">
         <img
-          src="https://upload.wikimedia.org/wikipedia/commons/8/89/Portrait_Placeholder.png"
+          src="./img/profile.jpg"
           alt="Foto Hadi Yusuf Al Ghifari"
         />
       </div>
@@ -68,7 +68,63 @@
   ====================================================== -->
     <section id="about">
       <h2>About Me</h2>
-      <!-- ISI DI SINI -->
+
+      <!-- Paragraf 1 — memanfaatkan text formatting: strong, em, u, mark, abbr -->
+      <p>
+        Saya adalah seorang <strong>Frontend Developer</strong> yang dalam
+        praktiknya bekerja secara <em>fullstack</em> di
+        <strong>PT Data Integrasi Inovasi</strong>. Di sana saya berkontribusi
+        pada pengembangan <u>Nuha</u> — sebuah platform
+        <abbr title="Sistem Informasi Manajemen Rumah Sakit">SIMRS</abbr> dan
+        <abbr title="Electronic Medical Record">EMR</abbr> yang digunakan rumah
+        sakit di seluruh Indonesia. Stack utama saya mencakup
+        <mark>Next.js, TypeScript, dan Tailwind CSS</mark>, ditambah berbagai
+        library modern seperti TanStack Query, Redux, dan shadcn/ui.
+      </p>
+
+      <!-- Paragraf 2 — text formatting: strong, em, del, u -->
+      <p>
+        Di luar pekerjaan, saya sedang menyelesaikan studi
+        <strong>S1 Teknik Informatika</strong> di Universitas Siber Asia sambil
+        terus mengembangkan diri di bidang <em>backend</em> dan
+        <em>DevOps</em>. Saya tertarik pada filosofi Stoik, menikmati musik
+        <del>indie</del> rock, dan sesekali berkutat dengan optimisasi sistem.
+        Bagi saya, <strong><u>kode yang baik</u></strong> bukan hanya kode yang
+        bekerja, tetapi kode yang <em>mudah dipahami orang lain</em>.
+      </p>
+
+      <!-- Minimal 3 gambar dengan caption -->
+      <div class="about-gallery">
+        <figure class="about-card">
+          <img
+            src="./img/workspace.jpg"
+            alt="Suasana meja kerja dengan kode di layar laptop"
+            loading="lazy"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e3a5f/ffffff?text=Workspace+setup';"
+          />
+          <figcaption>Workspace setup</figcaption>
+        </figure>
+
+        <figure class="about-card">
+          <img
+            src="./img/webdev.jpg"
+            alt="Layar menampilkan proses pengembangan web"
+            loading="lazy"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e3a5f/ffffff?text=Web+Development';"
+          />
+          <figcaption>Web Development</figcaption>
+        </figure>
+
+        <figure class="about-card">
+          <img
+            src="./img/learning.jpg"
+            alt="Cuplikan kode pemrograman dari dekat"
+            loading="lazy"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e3a5f/ffffff?text=Always+learning';"
+          />
+          <figcaption>Always learning</figcaption>
+        </figure>
+      </div>
     </section>
 
     <!-- ======================================================
@@ -78,7 +134,78 @@
   ====================================================== -->
     <section id="skills">
       <h2>Skills</h2>
-      <!-- ISI DI SINI -->
+
+      <!-- Tabel 1: Technical Skills -->
+      <h3>Technical Skills</h3>
+      <div class="table-wrap">
+        <table class="skill-table">
+          <thead>
+            <tr>
+              <th>Kategori</th>
+              <th>Teknologi</th>
+              <th>Level</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Frontend</td>
+              <td>Next.js, React, TypeScript, Tailwind CSS, Material UI, shadcn/ui</td>
+              <td><span class="badge badge-adv">Advanced</span></td>
+            </tr>
+            <tr>
+              <td>Backend</td>
+              <td>Express.js, Node.js, PostgreSQL, Sequelize</td>
+              <td><span class="badge badge-int">Intermediate</span></td>
+            </tr>
+            <tr>
+              <td>State Management</td>
+              <td>Redux, Zustand, TanStack Query</td>
+              <td><span class="badge badge-adv">Advanced</span></td>
+            </tr>
+            <tr>
+              <td>DevOps / Tools</td>
+              <td>Docker, GitLab CI/CD, Semaphore, OpenTelemetry</td>
+              <td><span class="badge badge-int">Intermediate</span></td>
+            </tr>
+            <tr>
+              <td>Integrations</td>
+              <td>BPJS, Satu Sehat API</td>
+              <td><span class="badge badge-int">Intermediate</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Tabel 2: Soft Skills -->
+      <h3>Soft Skills</h3>
+      <div class="table-wrap">
+        <table class="skill-table">
+          <thead>
+            <tr>
+              <th>Skill</th>
+              <th>Deskripsi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Problem Solving</td>
+              <td>Terbiasa debug dan tracing server-level secara mandiri di luar scope frontend.</td>
+            </tr>
+            <tr>
+              <td>Komunikasi</td>
+              <td>Kolaborasi lintas tim — medis, manajemen RS, dan developer.</td>
+            </tr>
+            <tr>
+              <td>Leadership</td>
+              <td>Pernah menjabat Tech Lead di PT Kabar Haji.</td>
+            </tr>
+            <tr>
+              <td>Self-Learning</td>
+              <td>Aktif mengeksplorasi teknologi baru seperti OTel, MCP, dan LangChain.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
     <!-- ======================================================
@@ -89,7 +216,49 @@
   ====================================================== -->
     <section id="experience">
       <h2>Experience</h2>
-      <!-- ISI DI SINI -->
+
+      <!-- Timeline pengalaman kerja; setiap perusahaan diberi link eksternal -->
+      <ul class="timeline">
+        <li>
+          <h3>
+            Frontend Developer
+            <span class="at">@
+              <a href="https://www.linkedin.com/company/pt-data-integrasi-inovasi/" target="_blank" rel="noopener">PT Data Integrasi Inovasi</a>
+            </span>
+          </h3>
+          <span class="period">2023 – Sekarang</span>
+          <p>
+            Mengembangkan platform EMR <strong>Nuha</strong> yang digunakan
+            rumah sakit di Indonesia. Terlibat dalam integrasi
+            <a href="https://www.bpjs-kesehatan.go.id/" target="_blank" rel="noopener">BPJS</a>,
+            <a href="https://satusehat.kemkes.go.id/" target="_blank" rel="noopener">Satu Sehat</a>,
+            dan fitur PRMRJ untuk RS Annisa Tangerang.
+          </p>
+        </li>
+        <li>
+          <h3>
+            Tech Lead
+            <span class="at">@
+              <a href="https://kabarhaji.com/" target="_blank" rel="noopener">PT Kabar Haji</a>
+            </span>
+          </h3>
+          <span class="period">2021 – 2023</span>
+          <p>
+            Memimpin tim pengembangan produk digital untuk layanan informasi
+            haji dan umroh, mulai dari perencanaan arsitektur hingga rilis
+            produksi.
+          </p>
+        </li>
+      </ul>
+
+      <!-- List ke-3: minat &amp; hobi (ordered list) -->
+      <h3>Minat &amp; Hobi</h3>
+      <ol class="hobi-list">
+        <li>Mendengarkan musik — terutama Arctic Monkeys &amp; indie rock.</li>
+        <li>Membaca tulisan Stoik, khususnya karya Seneca.</li>
+        <li>Eksplorasi tools baru: AI pipelines, OTel, dan MCP integrations.</li>
+        <li>Membangun marketplace leather goods untuk bisnis keluarga.</li>
+      </ol>
     </section>
 
     <!-- ======================================================
